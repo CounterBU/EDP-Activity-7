@@ -16,9 +16,9 @@ public sealed partial class UserEditorForm : Form
             new UserEditorModel
             {
                 EmpId = 1001,
-                FirstName = "Sample",
+                FirstName = "First Name",
                 MiddleName = "A.",
-                LastName = "Employee",
+                LastName = "Last Name",
                 DepartmentId = 101,
                 Salary = 25000,
                 City = "Sample City",
