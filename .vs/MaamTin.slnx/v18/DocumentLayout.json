@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|c:\\xampp\\htdocs\\maamtin\\activity\\maamtin\\maamtin\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|solutionrelative:maamtin\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07EBE163-2B93-48E9-9CC2-859295A17985}|MaamTin\\MaamTin.csproj|C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\maamtin\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07EBE163-2B93-48E9-9CC2-859295A17985}|MaamTin\\MaamTin.csproj|solutionrelative:maamtin\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|c:\\xampp\\htdocs\\maamtin\\activity\\maamtin\\maamtin\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|solutionrelative:maamtin\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|c:\\xampp\\htdocs\\maamtin\\activity\\maamtin\\maamtin\\appdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|solutionrelative:maamtin\\appdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|c:\\xampp\\htdocs\\maamtin\\activity\\maamtin\\maamtin\\excelexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|solutionrelative:maamtin\\excelexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\maamtin\\usereditorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|solutionrelative:maamtin\\usereditorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07EBE163-2B93-48E9-9CC2-859295A17985}|MaamTin\\MaamTin.csproj|C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\maamtin\\usereditorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07EBE163-2B93-48E9-9CC2-859295A17985}|MaamTin\\MaamTin.csproj|solutionrelative:maamtin\\usereditorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\maamtin\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A283AAA6-DEE7-B0AE-0DD1-39FFC8448ABE}|MaamTin\\MaamTin.csproj|solutionrelative:maamtin\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07EBE163-2B93-48E9-9CC2-859295A17985}|MaamTin\\MaamTin.csproj|C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\maamtin\\forgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07EBE163-2B93-48E9-9CC2-859295A17985}|MaamTin\\MaamTin.csproj|solutionrelative:maamtin\\forgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\LoginForm.cs",
+              "RelativeDocumentMoniker": "MaamTin\\LoginForm.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\LoginForm.cs [Design]",
+              "RelativeToolTip": "MaamTin\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:56:23.791Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MaamTin\\MainForm.Designer.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\MainForm.Designer.cs",
+              "RelativeToolTip": "MaamTin\\MainForm.Designer.cs",
+              "ViewState": "AgIAAFkCAAAAAAAAAAAcwF8CAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:00:25.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDataService.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\AppDataService.cs",
+              "RelativeDocumentMoniker": "MaamTin\\AppDataService.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\AppDataService.cs",
+              "RelativeToolTip": "MaamTin\\AppDataService.cs",
+              "ViewState": "AgIAAGgCAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:57:49.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExcelExportService.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\ExcelExportService.cs",
+              "RelativeDocumentMoniker": "MaamTin\\ExcelExportService.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\ExcelExportService.cs",
+              "RelativeToolTip": "MaamTin\\ExcelExportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:56:37.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserEditorForm.cs [Design]",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\UserEditorForm.cs",
+              "RelativeDocumentMoniker": "MaamTin\\UserEditorForm.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\UserEditorForm.cs [Design]",
+              "RelativeToolTip": "MaamTin\\UserEditorForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:56:22.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\LoginForm.cs",
+              "RelativeDocumentMoniker": "MaamTin\\LoginForm.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\LoginForm.cs [Design]",
+              "RelativeToolTip": "MaamTin\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:57:26.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ForgotPasswordForm.cs [Design]",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\ForgotPasswordForm.cs",
+              "RelativeDocumentMoniker": "MaamTin\\ForgotPasswordForm.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\ForgotPasswordForm.cs [Design]",
+              "RelativeToolTip": "MaamTin\\ForgotPasswordForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:57:16.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserEditorForm.cs [Design]",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\UserEditorForm.cs",
+              "RelativeDocumentMoniker": "MaamTin\\UserEditorForm.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\UserEditorForm.cs [Design]",
+              "RelativeToolTip": "MaamTin\\UserEditorForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:57:12.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\MainForm.cs",
+              "RelativeDocumentMoniker": "MaamTin\\MainForm.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\maamtin\\Activity\\MaamTin\\MaamTin\\MainForm.cs [Design]",
+              "RelativeToolTip": "MaamTin\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:57:05.726Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
