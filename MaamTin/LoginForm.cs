@@ -28,7 +28,7 @@ public sealed partial class LoginForm : Form
         var user = _dataService.Authenticate(usernameTextBox.Text, passwordTextBox.Text);
         if (user is null)
         {
-            MessageBox.Show(this, "Invalid credentials or inactive account.", "Sign In Failed", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            MessageBox.Show(this, "Invalid credentials or account is inactive.", "Sign In Failed", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             return;
         }
 
